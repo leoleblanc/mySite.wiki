@@ -11,7 +11,7 @@ As far as I see it, those are the REQUIREMENTS. Nice to haves will be to integra
 * Jest and Cypress
   * To showcase automated testing knowledge
 * CMS
-  * Which one I'm unsure, but since I'm hosting on EC2 it makes sense to be headless so I can remote in and make adjustments. But maybe that's quite why I should use headless
+  * Which one I'm unsure, but since I'm hosting on EC2 it makes sense to be headless so I can remote in and make adjustments. But maybe that's not quite why I should use headless
 * PostgreSQL
   * To put an example table?
 
