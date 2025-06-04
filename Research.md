@@ -15,5 +15,8 @@ As far as I see it, those are the REQUIREMENTS. Nice to haves will be to integra
 * PostgreSQL
   * To put an example table?
 
-5/20 UPDATE
+5/20/25 UPDATE
 I have decided I want to get the site up and running as soon as possible. While it would be nice to include infrastructure as well, at the moment that is a stretch goal. With this in mind, I am currently deliberating between using Github Pages and Vercel.
+
+6/3/25 UPDATE
+I've decided on Vercel. I'm going to update frontend to make it much more pleasing on the eyes, but for now a prototype is out there~
