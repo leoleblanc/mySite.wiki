@@ -12,3 +12,5 @@ This is where I will lay out my documentation and processes for how I've built m
   <li>[Research](https://github.com/leoleblanc/mySite/wiki/Research)</li>
   <li>[Vercel Integration](https://github.com/leoleblanc/mySite/wiki/Vercel-Integration)</li>
 </ul>
+
+[Vercel Integration](https://github.com/leoleblanc/mySite/wiki/Vercel-Integration)</li>
