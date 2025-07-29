@@ -1,16 +1,14 @@
-Welcome to the mySite wiki!
+# Welcome to my Site's Wiki!
 
 This is where I will lay out my documentation and processes for how I've built my personal website.
 
-NOTE: Right now my formatting for the below is all kinds of messed up. I'm wanting for the links to appear within the list item elements, but uh... I must not be doing something quite right.
+NOTE: Right now my formatting for the below isn't quite right. I'm wanting to have a sort of directory structure for my documents using list elements, but that doesn't seem to play nice with hyperlinks. For now, I'll go with how it looks below.
 
-<ul>
-  <li>History
-    <ul>
-      <li>[Initial Commit History Shenanigans](https://github.com/leoleblanc/mySite/wiki/Initial-Commit-History-Shenanigans)</li>
-      <li>[Old Readme](https://github.com/leoleblanc/mySite/wiki/OldReadme)</li>
-    </ul>
-  </li>
-  <li>[Research](https://github.com/leoleblanc/mySite/wiki/Research)</li>
-  <li>[Vercel Integration](https://github.com/leoleblanc/mySite/wiki/Vercel-Integration)</li>
-</ul>
+## History
+- [Initial Commit History Shenanigans](https://github.com/leoleblanc/mySite/wiki/Initial-Commit-History-Shenanigans)
+- [Old Readme](https://github.com/leoleblanc/mySite/wiki/OldReadme)
+
+## [Research](https://github.com/leoleblanc/mySite/wiki/Research)
+
+## [Vercel Integration](https://github.com/leoleblanc/mySite/wiki/Vercel-Integration)
+
